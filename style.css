@@ -1,0 +1,196 @@
+body {
+    background-color: black;
+    font-family: "Quantico", sans-serif;
+}
+
+h1 {
+    font-size: 40px;
+    text-align: center;
+    color: yellow;
+    margin: 15px 0px;
+}
+
+img {
+    display: block;
+    margin: 100px auto 0;
+}
+
+button {
+    background-color: yellow;
+    font-size: 24px;
+    padding: 10px 30px;
+    margin-right: 4px;
+    border-radius: 5px;
+    border: none;
+    transition: 0.25s ease;
+}
+
+button:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 10px rgba(255, 255, 0, 0.4);
+}
+
+.main.active {
+    background-color: yellow;
+    color: black;
+    box-shadow: 0 0 15px rgba(255, 255, 0, 0.8);
+    font-size: 29px;
+    transform: translateY(-2px);
+}
+
+hr{
+    border-color:yellow;
+}
+
+#panel {
+    margin-top: 20px;
+    color: yellow;
+}
+
+.name {
+    display: flex;
+    gap: 10px;
+    margin: 12px 0;
+    cursor:pointer;
+}
+
+.name label {
+    color: yellow;
+    font-size: 25px;
+}
+
+.name.done label {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.name.fade {
+    opacity: 0;
+    transition: 0.3s ease;
+}
+input[type="checkbox"] {
+    transform: scale(1.8);
+}
+#panel, #chat {
+    display: inline-block;
+    vertical-align: top;
+}
+
+#panel {
+    width: 40%;
+}
+
+#chat {
+    width: 55%;
+    color: yellow;
+}
+
+.close-btn {
+    background-color: red;
+    color: white;
+    padding: 8px 16px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.send-btn {
+    background-color: yellow;
+    color: black;
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+/* layout control */
+#chat input {
+    padding: 8px;
+    font-size: 16px;
+    width: 60%;
+    margin-top: 10px;
+}
+/* header row (name + X button) */
+.chat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: yellow;
+    margin-bottom: 10px;
+}
+
+.x1 {
+    background:none;
+    border: none;
+    color: yellow;
+    font-size: 28px;
+    cursor: pointer;
+    float: right;
+}
+
+#messages {
+    min-height: 150px;
+    margin-bottom: 10px;
+    color: yellow;
+}
+
+/* input + send row */
+.chat-input {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 8px;
+    font-size: 16px;
+}
+
+.chat-input button {
+    padding: 8px 14px;
+    font-size: 16px;
+    background: yellow;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.file-box {
+    background-color: #111;
+    border: 2px solid yellow;
+    border-radius: 10px;
+    padding: 20px;
+    width: 450px;
+    box-shadow: 0 0 20px rgba(255, 255, 0, 0.3);
+
+    color: yellow;
+}
+
+.file-header {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+
+    border-bottom: 1px solid yellow;
+
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+
+    letter-spacing: 2px;
+}
+
+.equipment-image {
+    width: 100%;
+    border: 1px solid yellow;
+    margin-top: 0px;
+}
+
+.status {
+    margin-top: 15px;
+    font-weight: bold;
+}
